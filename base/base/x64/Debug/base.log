@@ -1,0 +1,17 @@
+﻿  yuan.c
+C:\Users\27199\Desktop\message control system\base\yuan.c(125,3): warning C4033: “creatnode”必须返回值
+C:\Users\27199\Desktop\message control system\base\yuan.c(173,3): warning C4033: “search_medicine_id”必须返回值
+C:\Users\27199\Desktop\message control system\base\yuan.c(210,9): warning C4477: “scanf”: 格式字符串“%d”需要类型“int *”的参数，但可变参数 1 拥有了类型“char *”
+      C:\Users\27199\Desktop\message control system\base\yuan.c(210,9):
+      请考虑在格式字符串中使用“%hhd”
+  
+C:\Users\27199\Desktop\message control system\base\yuan.c(215,3): warning C4033: “search_medicine_name”必须返回值
+C:\Users\27199\Desktop\message control system\base\yuan.c(260,3): warning C4033: “search_medicine_and”必须返回值
+C:\Users\27199\Desktop\message control system\base\yuan.c(310,6): warning C4101: “point”: 未引用的局部变量
+C:\Users\27199\Desktop\message control system\base\yuan.c(662,3): warning C4033: “creatnode_user”必须返回值
+C:\Users\27199\Desktop\message control system\base\yuan.c(133,1): warning C4715: “creatnode”: 不是所有的控件路径都返回值
+C:\Users\27199\Desktop\message control system\base\yuan.c(217,1): warning C4715: “search_medicine_name”: 不是所有的控件路径都返回值
+C:\Users\27199\Desktop\message control system\base\yuan.c(175,1): warning C4715: “search_medicine_id”: 不是所有的控件路径都返回值
+C:\Users\27199\Desktop\message control system\base\yuan.c(262,1): warning C4715: “search_medicine_and”: 不是所有的控件路径都返回值
+C:\Users\27199\Desktop\message control system\base\yuan.c(669,1): warning C4715: “creatnode_user”: 不是所有的控件路径都返回值
+  base.vcxproj -> C:\Users\27199\Desktop\message control system\base\x64\Debug\base.exe
